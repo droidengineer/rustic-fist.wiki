@@ -18,9 +18,39 @@ Rust and [JSON](https://crates.io/crates/serde_json). An [SQLite DB](https://cra
 > [!CAUTION]
 > Not all commands are available at all times. Some commands do not display on the help menu. See the code for details.
 
+> [!NOTE]
+> The CLI (command line interface) takes your input, evaluates it to a valid command, and executes it against the data back-end. Output is formatted and displayed using a familiar filesystem kind of metaphor. 
+
+## ls, dir
+When you want to list the contents of a FIST: Ultimate Supply matrix.
+`ls` without arguments dynamically gathers the size, tables, and entry data from the JSON data files and displays it in an "ls/dir" type format.
+
+### roles
+### traits
+### matrix tables
+
+## search
+When you want to find a given entry from the tables.
+### roles
+### traits
+### matrix
 
 
+## random, rnd
+### role
+### trait
+### npc
+### enemy
+### merc
+### mission
+### mission_prompt
 
+### banner
+### promo
+
+## credits
+
+## help
 
 
 
